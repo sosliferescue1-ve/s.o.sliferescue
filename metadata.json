@@ -1,0 +1,6 @@
+{
+  "name": "S.O.S Life Rescue",
+  "description": "Una aplicación exclusiva para enviar documentos, fotos y videos de rescate, gestionar participantes e instructores, subir calificaciones y controlar los pagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
